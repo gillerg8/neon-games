@@ -5,16 +5,37 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Neon Games</title>
 <style>
-  body { background:#0d0221; color:#e0e0ff; font-family:monospace; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100vh; margin:0; }
-  h1 { color:#ff2e97; text-shadow:0 0 20px #ff2e97; letter-spacing:8px; }
-  a { color:#00f0ff; font-size:1.3em; text-decoration:none; border:2px solid #00f0ff; padding:12px 28px; border-radius:8px; box-shadow:0 0 15px rgba(0,240,255,.4); }
-  a:hover { background:rgba(0,240,255,.1); }
-  p { color:#8888aa; }
+  body { background:#0d0221; color:#e0e0ff; font-family:monospace; margin:0; padding:40px 20px; display:flex; flex-direction:column; align-items:center; }
+  h1 { color:#ff2e97; text-shadow:0 0 20px #ff2e97; letter-spacing:8px; margin:0 0 8px; }
+  .sub { color:#8888aa; margin-bottom:40px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:20px; width:100%; max-width:900px; }
+  .card { border:2px solid #00f0ff; border-radius:10px; padding:20px; box-shadow:0 0 15px rgba(0,240,255,.25); text-decoration:none; color:#e0e0ff; transition:all .2s; }
+  .card:hover { background:rgba(0,240,255,.08); box-shadow:0 0 25px rgba(0,240,255,.5); }
+  .card h2 { color:#00f0ff; margin:0 0 6px; font-size:1.2em; }
+  .card .genre { color:#ff2e97; font-size:.85em; margin-bottom:10px; }
+  .card .blurb { color:#aaaacc; font-size:.9em; }
+  .card .date { color:#666688; font-size:.8em; margin-top:12px; }
+  .empty { color:#8888aa; }
 </style>
 </head>
 <body>
 <h1>NEON GAMES</h1>
-<p>turn-based micro-roguelike &mdash; swipe to move, bump to attack</p>
-<a href="delve/">PLAY DELVE</a>
+<div class="sub">built nightly, published automatically</div>
+<div class="grid" id="grid"><span class="empty">loading…</span></div>
+<script>
+fetch('games.json?t=' + Date.now()).then(r => r.json()).then(m => {
+  const grid = document.getElementById('grid');
+  if (!m.games || !m.games.length) { grid.innerHTML = '<span class="empty">no games yet</span>'; return; }
+  grid.innerHTML = m.games.map(g =>
+    '<a class="card" href="' + g.slug + '/">' +
+    '<h2>' + g.title + '</h2>' +
+    '<div class="genre">' + (g.genre || '') + '</div>' +
+    '<div class="blurb">' + (g.blurb || '') + '</div>' +
+    '<div class="date">' + (g.date || '') + '</div></a>'
+  ).join('');
+}).catch(() => {
+  document.getElementById('grid').innerHTML = '<span class="empty">could not load games list</span>';
+});
+</script>
 </body>
 </html>
