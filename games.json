@@ -1,0 +1,12 @@
+{
+  "games": [
+    {
+      "slug": "delve",
+      "title": "DELVE",
+      "genre": "turn-based micro-roguelike",
+      "blurb": "Swipe to move, bump to attack. Every enemy moves when you do.",
+      "date": "2026-12-10",
+      "url": "delve/"
+    }
+  ]
+}
