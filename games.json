@@ -23,6 +23,14 @@
       "blurb": "Lead your moth swarm through a bioluminescent night garden.",
       "date": "2026-12-10",
       "url": "moth-rally/"
+    },
+    {
+      "slug": "prism-break",
+      "title": "PRISM BREAK",
+      "genre": "zero-G color-match arcade",
+      "blurb": "Your magazine IS the arena: shatter crystals with matching-color shards, farm ammo, survive the Spectrum.",
+      "date": "2026-12-10",
+      "url": "prism-break/"
     }
   ]
 }
