@@ -15,6 +15,14 @@
       "blurb": "Build the maze, place the towers, hold the line.",
       "date": "2026-12-10",
       "url": "hexhold/"
+    },
+    {
+      "slug": "moth-rally",
+      "title": "Moth Rally",
+      "genre": "swarm-guidance arcade",
+      "blurb": "Guide a swarm of luminous moths through a bioluminescent night garden — your swarm is your light, your economy, and your health.",
+      "date": "2026-12-10",
+      "url": "moth-rally/"
     }
   ]
 }
