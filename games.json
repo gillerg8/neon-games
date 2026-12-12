@@ -1,20 +1,20 @@
 {
   "games": [
     {
+      "slug": "beacon-siege",
+      "title": "Beacon Siege",
+      "genre": "spectrum beam defense",
+      "blurb": "You are the lighthouse beam: sweep, match spectra, burn the shadows until dawn.",
+      "date": "2026-12-12",
+      "url": "beacon-siege/"
+    },
+    {
       "slug": "prism-break",
       "title": "PRISM BREAK",
       "genre": "zero-G color-match arcade",
       "blurb": "Your magazine IS the arena: shatter crystals with matching-color shards, farm ammo, survive the Spectrum.",
       "date": "2026-12-11",
       "url": "prism-break/"
-    },
-    {
-      "slug": "beacon-siege",
-      "title": "Beacon Siege",
-      "genre": "spectrum beam defense",
-      "blurb": "You are the lighthouse beam: sweep, match spectra, burn the shadows until dawn.",
-      "date": "2026-12-11",
-      "url": "beacon-siege/"
     },
     {
       "slug": "delve",
