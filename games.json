@@ -9,6 +9,14 @@
       "url": "prism-break/"
     },
     {
+      "slug": "beacon-siege",
+      "title": "Beacon Siege",
+      "genre": "spectrum beam defense",
+      "blurb": "You are the lighthouse beam: sweep, match spectra, burn the shadows until dawn.",
+      "date": "2026-12-11",
+      "url": "beacon-siege/"
+    },
+    {
       "slug": "delve",
       "title": "DELVE",
       "genre": "turn-based micro-roguelike",
