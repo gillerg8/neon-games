@@ -9,6 +9,14 @@
       "url": "mossway/"
     },
     {
+      "slug": "hush",
+      "title": "HUSH",
+      "genre": "top-down stealth crawl",
+      "blurb": "The facility listens — every footstep is noise, every searchlight is exposure.",
+      "date": "2026-12-14",
+      "url": "hush/"
+    },
+    {
       "slug": "bioform",
       "title": "BIOFORM",
       "genre": "evolution ecosystem action",
