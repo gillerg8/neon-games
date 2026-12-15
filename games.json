@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "mossway",
+      "title": "MOSSWAY",
+      "genre": "physics bridge-runner",
+      "blurb": "Build the bridge as you run it — every plank you spend is a promise to your own HP.",
+      "date": "2026-12-14",
+      "url": "mossway/"
+    },
+    {
       "slug": "bioform",
       "title": "BIOFORM",
       "genre": "evolution ecosystem action",
