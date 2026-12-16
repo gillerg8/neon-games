@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "tetherfall",
+      "title": "Tetherfall",
+      "genre": "rope-economy vertical descent",
+      "blurb": "Rappel a living canyon on a rope that is your HP and your multiplier — sever it to fly, but the cut is gone forever.",
+      "date": "2026-12-16",
+      "url": "tetherfall/"
+    },
+    {
       "slug": "mossway",
       "title": "MOSSWAY",
       "genre": "physics bridge-runner",
