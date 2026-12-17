@@ -9,6 +9,14 @@
       "url": "tetherfall/"
     },
     {
+      "slug": "nightshift",
+      "title": "NIGHTSHIFT",
+      "genre": "hotel-concierge routing",
+      "blurb": "Route guests to their rooms before the hotel floor rewrites itself — lost guests become SHADEs.",
+      "date": "2026-12-16",
+      "url": "nightshift/"
+    },
+    {
       "slug": "mossway",
       "title": "MOSSWAY",
       "genre": "physics bridge-runner",
