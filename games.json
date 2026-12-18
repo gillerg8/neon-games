@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "necroflow",
+      "title": "NECROFLOW",
+      "genre": "reverse tower defense",
+      "blurb": "You are the dungeon: dig the maze, place rooms, rally shades, break the Champions.",
+      "date": "2026-12-17",
+      "url": "necroflow/"
+    },
+    {
       "slug": "tetherfall",
       "title": "Tetherfall",
       "genre": "rope-economy vertical descent",
