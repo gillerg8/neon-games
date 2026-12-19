@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "loomsmith",
+      "title": "LOOMSMITH",
+      "genre": "spell-weaving roguelike",
+      "blurb": "Weave neon threads on the loom grid — connected groups fire as spells; defend the Great Loom from the Unravelers.",
+      "date": "2026-12-18",
+      "url": "loomsmith/"
+    },
+    {
       "slug": "necroflow",
       "title": "NECROFLOW",
       "genre": "reverse tower defense",
