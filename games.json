@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "lanternfall",
+      "title": "LANTERNFALL",
+      "genre": "swing-catch arcade",
+      "blurb": "Pump a crane-hook swing over a festival canal and catch falling embers before they drown.",
+      "date": "2026-12-19",
+      "url": "lanternfall/"
+    },
+    {
       "slug": "loomsmith",
       "title": "LOOMSMITH",
       "genre": "spell-weaving roguelike",
