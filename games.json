@@ -9,6 +9,14 @@
       "url": "lanternfall/"
     },
     {
+      "slug": "plot",
+      "title": "PLOT",
+      "genre": "cozy farm season sim",
+      "blurb": "Plant, water, harvest for 10 days — the forecast is only 70% right. Farm the probability.",
+      "date": "2026-12-20",
+      "url": "plot/"
+    },
+    {
       "slug": "loomsmith",
       "title": "LOOMSMITH",
       "genre": "spell-weaving roguelike",
