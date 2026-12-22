@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "static",
+      "title": "STATIC",
+      "genre": "echolocation stealth",
+      "blurb": "A pitch-black bunker where your sonar ping is the only light — and the dinner bell. Map the dark, out-hear the Hunter.",
+      "date": "2026-12-21",
+      "url": "static/"
+    },
+    {
       "slug": "lanternfall",
       "title": "LANTERNFALL",
       "genre": "swing-catch arcade",
