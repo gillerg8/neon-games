@@ -9,6 +9,14 @@
       "url": "static/"
     },
     {
+      "slug": "echo-heist",
+      "title": "Echo Heist",
+      "genre": "puzzle heist",
+      "blurb": "Record echoes of your past to hold plates, bait guards and crack the vault — one ghost crew, zero mistakes allowed.",
+      "date": "2026-12-22",
+      "url": "echo-heist/"
+    },
+    {
       "slug": "lanternfall",
       "title": "LANTERNFALL",
       "genre": "swing-catch arcade",
