@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "cinderpost",
+      "title": "CINDERPOST",
+      "genre": "ice-routing courier",
+      "blurb": "Draw sled routes across cracking ice. Every delivery weakens the map.",
+      "date": "2026-12-23",
+      "url": "cinderpost/"
+    },
+    {
       "slug": "static",
       "title": "STATIC",
       "genre": "echolocation stealth",
