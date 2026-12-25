@@ -9,6 +9,14 @@
       "url": "cinderpost/"
     },
     {
+      "slug": "emberfall",
+      "title": "EMBERFALL",
+      "genre": "turn-based wildfire tactics",
+      "blurb": "Fire runs downwind. Burn the blight, and do not be standing there.",
+      "date": "2026-12-24",
+      "url": "emberfall/"
+    },
+    {
       "slug": "static",
       "title": "STATIC",
       "genre": "echolocation stealth",
