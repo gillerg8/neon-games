@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "mimic",
+      "title": "MIMIC",
+      "genre": "shapeshifting reef stealth",
+      "blurb": "Touch a creature, wear its shape, and slip past the hunters.",
+      "date": "2026-12-27",
+      "url": "mimic/"
+    },
+    {
       "slug": "signal-decay",
       "title": "SIGNAL DECAY",
       "genre": "space station survival",
