@@ -1,20 +1,20 @@
 {
   "games": [
     {
+      "slug": "kiln",
+      "title": "KILN",
+      "genre": "pottery craft arcade",
+      "blurb": "Center on the beat, drag the clay into shape, paint, glaze and fire it, and keep the salamander out of your kiln.",
+      "date": "2026-12-28",
+      "url": "kiln/"
+    },
+    {
       "slug": "mimic",
       "title": "MIMIC",
       "genre": "shapeshifting reef stealth",
       "blurb": "Touch a creature, wear its shape, and slip past the hunters.",
       "date": "2026-12-27",
       "url": "mimic/"
-    },
-    {
-      "slug": "kiln",
-      "title": "KILN",
-      "genre": "pottery craft arcade",
-      "blurb": "Center on the beat, drag the clay into shape, paint, glaze and fire it, and keep the salamander out of your kiln.",
-      "date": "2026-12-27",
-      "url": "kiln/"
     },
     {
       "slug": "signal-decay",
