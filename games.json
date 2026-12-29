@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "gloamkeeper",
+      "title": "GLOAMKEEPER",
+      "genre": "lantern-keeping night defense",
+      "blurb": "Keep the canal lit until dawn — tap lanterns, flare the dark, and hold the flame at dawn.",
+      "date": "2026-12-29",
+      "url": "gloamkeeper/"
+    },
+    {
       "slug": "kiln",
       "title": "KILN",
       "genre": "pottery craft arcade",
