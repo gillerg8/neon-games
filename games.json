@@ -1,6 +1,14 @@
 {
   "games": [
     {
+      "slug": "tidepool",
+      "title": "TIDEPOOL",
+      "genre": "tidepool foraging",
+      "blurb": "Route your foray ahead of the tide — net creatures before the pools flood or drain.",
+      "date": "2026-12-31",
+      "url": "tidepool/"
+    },
+    {
       "slug": "chain-reaction",
       "title": "Chain Reaction",
       "genre": "physics chain-reaction demolition puzzle",
