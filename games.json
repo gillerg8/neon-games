@@ -1,20 +1,20 @@
 {
   "games": [
     {
+      "slug": "aftershock",
+      "title": "AFTERSHOCK",
+      "genre": "rubble-stabilization puzzle",
+      "blurb": "The tower already fell — lock the settling rubble before it reaches the shelter.",
+      "date": "2027-01-02",
+      "url": "aftershock/"
+    },
+    {
       "slug": "tidepool",
       "title": "TIDEPOOL",
       "genre": "tidepool foraging",
       "blurb": "Route your foray ahead of the tide — net creatures before the pools flood or drain.",
       "date": "2027-01-01",
       "url": "tidepool/"
-    },
-    {
-      "slug": "aftershock",
-      "title": "AFTERSHOCK",
-      "genre": "rubble-stabilization puzzle",
-      "blurb": "The tower already fell — lock the settling rubble before it reaches the shelter.",
-      "date": "2027-01-01",
-      "url": "aftershock/"
     },
     {
       "slug": "chain-reaction",
