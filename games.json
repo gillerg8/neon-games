@@ -9,6 +9,14 @@
       "url": "tidepool/"
     },
     {
+      "slug": "aftershock",
+      "title": "AFTERSHOCK",
+      "genre": "rubble-stabilization puzzle",
+      "blurb": "The tower already fell — lock the settling rubble before it reaches the shelter.",
+      "date": "2027-01-01",
+      "url": "aftershock/"
+    },
+    {
       "slug": "chain-reaction",
       "title": "Chain Reaction",
       "genre": "physics chain-reaction demolition puzzle",
